@@ -1,0 +1,4 @@
+=Welcome to the NXPhlite-kit wiki!=
+This is a test Wiki page for the:
+* [[NXPX4]] 
+* [[NXPESC-UF1]]
